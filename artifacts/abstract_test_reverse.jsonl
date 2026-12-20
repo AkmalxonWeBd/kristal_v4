@@ -1,0 +1,14 @@
+{"type": "fact", "text": ["z02", "x08", "R"], "section": "s", "id": "f40"}
+{"type": "fact", "text": ["z05", "x01", "R"], "section": "s", "id": "f41"}
+{"type": "qa", "question": ["?", "x00", "C"], "answer": ["z02", "c"], "section": "s", "id": "q42"}
+{"type": "qa", "question": ["?", "x06", "C"], "answer": ["z00", "c"], "section": "s", "id": "q43"}
+{"type": "qa", "question": ["?", "x03", "C"], "answer": ["z04", "c"], "section": "s", "id": "q44"}
+{"type": "qa", "question": ["?", "x01", "H"], "answer": ["z00", "h"], "section": "s", "id": "q45"}
+{"type": "qa", "question": ["?", "z02", "I"], "answer": ["x08", "&", "x05", "&", "x04", "&", "x00", "i"], "section": "s", "id": "q46"}
+{"type": "qa", "question": ["?", "z04", "I"], "answer": ["x03", "i"], "section": "s", "id": "q47"}
+{"type": "qa", "question": ["?", "z05", "I"], "answer": ["x01", "i"], "section": "s", "id": "q48"}
+{"type": "qa", "question": ["?", "z00", "I"], "answer": ["x06", "i"], "section": "s", "id": "q49"}
+{"type": "qa", "question": ["?", "z02", "x04", "P"], "answer": ["y"], "section": "s", "id": "q50"}
+{"type": "qa", "question": ["?", "z01", "x04", "P"], "answer": ["n"], "section": "s", "id": "q51"}
+{"type": "qa", "question": ["?", "x04", "H"], "answer": null, "section": "s", "id": "q52"}
+{"type": "qa", "question": ["?", "x99", "C"], "answer": null, "section": "s", "id": "q53"}

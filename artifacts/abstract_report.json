@@ -1,0 +1,2425 @@
+{
+  "warning": "These are abstract regression results, not the missing 14 Kelvani questions.",
+  "variants": [
+    {
+      "dataset": "abstract_symbols_not_Kelvani",
+      "order": "forward",
+      "learning_seconds": 0.07259763700039912,
+      "train": {
+        "facts": 17,
+        "dialogues": 23
+      },
+      "development": {
+        "total": 7,
+        "correct": 5,
+        "wrong": 0,
+        "unknown": 0,
+        "correct_rejection": 2,
+        "hallucination": 0,
+        "answerable_total": 5,
+        "rejection_total": 2,
+        "accuracy_answered": 1.0,
+        "accuracy_answerable_all": 1.0,
+        "rejection_accuracy": 1.0,
+        "accuracy_all": 1.0,
+        "calibration_samples": 5,
+        "calibration": [
+          {
+            "confidence": 1.0,
+            "count": 5.0,
+            "observed_accuracy": 1.0,
+            "monotone_accuracy": 1.0,
+            "raw_monotonic": true
+          }
+        ],
+        "errors": [],
+        "unknowns": [],
+        "rejections": [
+          {
+            "id": "dq8",
+            "question": [
+              "C",
+              "x98",
+              "?"
+            ],
+            "expected": null,
+            "answerable": false,
+            "predicted": null,
+            "status": "correct_rejection",
+            "confidence": 0.0,
+            "reason": "best_hypotheses_abstain",
+            "relation": "C {0} ? => c {0} | R {0} {0} value={1} last",
+            "alternatives": []
+          },
+          {
+            "id": "dq9",
+            "question": [
+              "H",
+              "x12",
+              "?"
+            ],
+            "expected": null,
+            "answerable": false,
+            "predicted": null,
+            "status": "correct_rejection",
+            "confidence": 0.0,
+            "reason": "best_hypotheses_abstain",
+            "relation": "H {0} ? => h {0} | R {0} {0} value={1} previous",
+            "alternatives": []
+          }
+        ]
+      },
+      "final_test": {
+        "total": 12,
+        "correct": 10,
+        "wrong": 0,
+        "unknown": 0,
+        "correct_rejection": 2,
+        "hallucination": 0,
+        "answerable_total": 10,
+        "rejection_total": 2,
+        "accuracy_answered": 1.0,
+        "accuracy_answerable_all": 1.0,
+        "rejection_accuracy": 1.0,
+        "accuracy_all": 1.0,
+        "calibration_samples": 10,
+        "calibration": [
+          {
+            "confidence": 1.0,
+            "count": 10.0,
+            "observed_accuracy": 1.0,
+            "monotone_accuracy": 1.0,
+            "raw_monotonic": true
+          }
+        ],
+        "errors": [],
+        "unknowns": [],
+        "rejections": [
+          {
+            "id": "q52",
+            "question": [
+              "H",
+              "x04",
+              "?"
+            ],
+            "expected": null,
+            "answerable": false,
+            "predicted": null,
+            "status": "correct_rejection",
+            "confidence": 0.0,
+            "reason": "best_hypotheses_abstain",
+            "relation": "H {0} ? => h {0} | R {0} {0} value={1} previous",
+            "alternatives": []
+          },
+          {
+            "id": "q53",
+            "question": [
+              "C",
+              "x99",
+              "?"
+            ],
+            "expected": null,
+            "answerable": false,
+            "predicted": null,
+            "status": "correct_rejection",
+            "confidence": 0.0,
+            "reason": "best_hypotheses_abstain",
+            "relation": "C {0} ? => c {0} | R {0} {0} value={1} last",
+            "alternatives": []
+          }
+        ]
+      },
+      "final_rows": [
+        {
+          "id": "q42",
+          "question": [
+            "C",
+            "x00",
+            "?"
+          ],
+          "expected": [
+            "c",
+            "z02"
+          ],
+          "answerable": true,
+          "predicted": [
+            "c",
+            "z02"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "C {0} ? => c {0} | R {0} {0} value={1} last",
+          "alternatives": []
+        },
+        {
+          "id": "q43",
+          "question": [
+            "C",
+            "x06",
+            "?"
+          ],
+          "expected": [
+            "c",
+            "z00"
+          ],
+          "answerable": true,
+          "predicted": [
+            "c",
+            "z00"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "C {0} ? => c {0} | R {0} {0} value={1} last",
+          "alternatives": []
+        },
+        {
+          "id": "q44",
+          "question": [
+            "C",
+            "x03",
+            "?"
+          ],
+          "expected": [
+            "c",
+            "z04"
+          ],
+          "answerable": true,
+          "predicted": [
+            "c",
+            "z04"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "C {0} ? => c {0} | R {0} {0} value={1} last",
+          "alternatives": []
+        },
+        {
+          "id": "q45",
+          "question": [
+            "H",
+            "x01",
+            "?"
+          ],
+          "expected": [
+            "h",
+            "z00"
+          ],
+          "answerable": true,
+          "predicted": [
+            "h",
+            "z00"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "H {0} ? => h {0} | R {0} {0} value={1} previous",
+          "alternatives": []
+        },
+        {
+          "id": "q46",
+          "question": [
+            "I",
+            "z02",
+            "?"
+          ],
+          "expected": [
+            "i",
+            "x00",
+            "&",
+            "x04",
+            "&",
+            "x05",
+            "&",
+            "x08"
+          ],
+          "answerable": true,
+          "predicted": [
+            "i",
+            "x00",
+            "&",
+            "x04",
+            "&",
+            "x05",
+            "&",
+            "x08"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "I {0} ? => i {0} | R {0} {0} value={1} last",
+          "alternatives": []
+        },
+        {
+          "id": "q47",
+          "question": [
+            "I",
+            "z04",
+            "?"
+          ],
+          "expected": [
+            "i",
+            "x03"
+          ],
+          "answerable": true,
+          "predicted": [
+            "i",
+            "x03"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "I {0} ? => i {0} | R {0} {0} value={1} last",
+          "alternatives": []
+        },
+        {
+          "id": "q48",
+          "question": [
+            "I",
+            "z05",
+            "?"
+          ],
+          "expected": [
+            "i",
+            "x01"
+          ],
+          "answerable": true,
+          "predicted": [
+            "i",
+            "x01"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "I {0} ? => i {0} | R {0} {0} value={1} last",
+          "alternatives": []
+        },
+        {
+          "id": "q49",
+          "question": [
+            "I",
+            "z00",
+            "?"
+          ],
+          "expected": [
+            "i",
+            "x06"
+          ],
+          "answerable": true,
+          "predicted": [
+            "i",
+            "x06"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "I {0} ? => i {0} | R {0} {0} value={1} last",
+          "alternatives": []
+        },
+        {
+          "id": "q50",
+          "question": [
+            "P",
+            "x04",
+            "z02",
+            "?"
+          ],
+          "expected": [
+            "y"
+          ],
+          "answerable": true,
+          "predicted": [
+            "y"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "P {0} {0} ? => {0} | R {0} {0} value={1} choice",
+          "alternatives": []
+        },
+        {
+          "id": "q51",
+          "question": [
+            "P",
+            "x04",
+            "z01",
+            "?"
+          ],
+          "expected": [
+            "n"
+          ],
+          "answerable": true,
+          "predicted": [
+            "n"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "P {0} {0} ? => {0} | R {0} {0} value={1} choice",
+          "alternatives": []
+        },
+        {
+          "id": "q52",
+          "question": [
+            "H",
+            "x04",
+            "?"
+          ],
+          "expected": null,
+          "answerable": false,
+          "predicted": null,
+          "status": "correct_rejection",
+          "confidence": 0.0,
+          "reason": "best_hypotheses_abstain",
+          "relation": "H {0} ? => h {0} | R {0} {0} value={1} previous",
+          "alternatives": []
+        },
+        {
+          "id": "q53",
+          "question": [
+            "C",
+            "x99",
+            "?"
+          ],
+          "expected": null,
+          "answerable": false,
+          "predicted": null,
+          "status": "correct_rejection",
+          "confidence": 0.0,
+          "reason": "best_hypotheses_abstain",
+          "relation": "C {0} ? => c {0} | R {0} {0} value={1} last",
+          "alternatives": []
+        }
+      ],
+      "reason_counts": [
+        {
+          "status": "correct",
+          "reason": "generated",
+          "count": 10
+        },
+        {
+          "status": "correct_rejection",
+          "reason": "best_hypotheses_abstain",
+          "count": 2
+        }
+      ],
+      "stream_next_unit": {
+        "A": {
+          "accuracy": 0.17142857142857143,
+          "coverage": 0.8857142857142857,
+          "transitions": 35.0
+        },
+        "A+B": {
+          "accuracy": 0.17142857142857143,
+          "coverage": 0.8857142857142857,
+          "transitions": 35.0
+        },
+        "A+B+C": {
+          "accuracy": 0.17142857142857143,
+          "coverage": 0.8857142857142857,
+          "transitions": 35.0
+        }
+      },
+      "statistics_after_test_facts": {
+        "stream": {
+          "units": 52,
+          "merges": 17,
+          "classes": 1,
+          "class_crystal_units": 44,
+          "exact_contexts": 26,
+          "class_contexts": 2
+        },
+        "dialogue": {
+          "relations": 43,
+          "active_schemas": 8,
+          "cells": 18,
+          "versions": 36,
+          "cell_queries": 222,
+          "cell_candidate_visits": 76,
+          "mean_cell_candidates": 0.34234234234234234,
+          "relation_queries": 12,
+          "relation_candidate_visits": 516,
+          "mean_relation_candidates": 43.0
+        }
+      },
+      "relations": [
+        {
+          "signature": "{0} {0} ? => c {0} | R {0} {0} value={1} last",
+          "support": 9,
+          "leave_one_out": [
+            9,
+            9
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => h {0} | R {0} {0} value={1} previous",
+          "support": 4,
+          "leave_one_out": [
+            4,
+            4
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => i {0} | R {0} {0} value={1} last",
+          "support": 4,
+          "leave_one_out": [
+            4,
+            4
+          ],
+          "constraints": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => i {0} | R {0} {0} value={1} majority",
+          "support": 4,
+          "leave_one_out": [
+            4,
+            4
+          ],
+          "constraints": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => {0} z00 | R {0} z00 value={0} choice",
+          "support": 3,
+          "leave_one_out": [
+            2,
+            3
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => {0} z00 | R {0} z02 value={0} choice",
+          "support": 3,
+          "leave_one_out": [
+            2,
+            3
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => {0} z00 | R {0} z02 value={0} choice",
+          "support": 3,
+          "leave_one_out": [
+            2,
+            3
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => {0} z01 | R {0} z01 value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => {0} z01 | R {0} z01 value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => {0} z01 | R {0} z01 value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => {0} z01 | R {0} z01 value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => {0} z03 | R {0} z00 value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => {0} z03 | R {0} z00 value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => {0} z03 | R {0} z03 value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => {0} z03 | R {0} z03 value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => {0} z03 | R {0} z03 value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "{0} {0} ? => {0} z03 | R {0} z03 value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "C {0} ? => c {0} | R {0} {0} value={1} last",
+          "support": 9,
+          "leave_one_out": [
+            9,
+            9
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P {0} {0} ? => {0} | R {0} {0} value={1} choice",
+          "support": 6,
+          "leave_one_out": [
+            6,
+            6
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "signature": "P {0} {0} ? => {0} | R {0} {0} value={1} choice",
+          "support": 6,
+          "leave_one_out": [
+            6,
+            6
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "signature": "H {0} ? => h {0} | R {0} {0} value={1} previous",
+          "support": 4,
+          "leave_one_out": [
+            4,
+            4
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "I {0} ? => i {0} | R {0} {0} value={1} last",
+          "support": 4,
+          "leave_one_out": [
+            4,
+            4
+          ],
+          "constraints": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "signature": "I {0} ? => i {0} | R {0} {0} value={1} majority",
+          "support": 4,
+          "leave_one_out": [
+            4,
+            4
+          ],
+          "constraints": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "signature": "P x00 {0} ? => {0} | R x00 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x00 {0} ? => {0} | R x00 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x00 {0} ? => {0} | R x00 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x00 {0} ? => {0} | R x00 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x00 {0} ? => {0} | R x06 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x00 {0} ? => {0} | R x06 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x01 {0} ? => {0} | R x00 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x01 {0} ? => {0} | R x00 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x01 {0} ? => {0} | R x03 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x01 {0} ? => {0} | R x03 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x01 {0} ? => {0} | R x06 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x01 {0} ? => {0} | R x06 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x03 {0} ? => {0} | R x03 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x03 {0} ? => {0} | R x03 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x03 {0} ? => {0} | R x03 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P x03 {0} ? => {0} | R x03 {0} value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P {0} z00 ? => {0} | R {0} z00 value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P {0} z00 ? => {0} | R {0} z00 value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P {0} z00 ? => {0} | R {0} z02 value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "P {0} z00 ? => {0} | R {0} z02 value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "abstract_symbols_not_Kelvani",
+      "order": "reverse",
+      "learning_seconds": 0.07336206499985565,
+      "train": {
+        "facts": 17,
+        "dialogues": 23
+      },
+      "development": {
+        "total": 7,
+        "correct": 5,
+        "wrong": 0,
+        "unknown": 0,
+        "correct_rejection": 2,
+        "hallucination": 0,
+        "answerable_total": 5,
+        "rejection_total": 2,
+        "accuracy_answered": 1.0,
+        "accuracy_answerable_all": 1.0,
+        "rejection_accuracy": 1.0,
+        "accuracy_all": 1.0,
+        "calibration_samples": 5,
+        "calibration": [
+          {
+            "confidence": 1.0,
+            "count": 5.0,
+            "observed_accuracy": 1.0,
+            "monotone_accuracy": 1.0,
+            "raw_monotonic": true
+          }
+        ],
+        "errors": [],
+        "unknowns": [],
+        "rejections": [
+          {
+            "id": "dq8",
+            "question": [
+              "?",
+              "x98",
+              "C"
+            ],
+            "expected": null,
+            "answerable": false,
+            "predicted": null,
+            "status": "correct_rejection",
+            "confidence": 0.0,
+            "reason": "best_hypotheses_abstain",
+            "relation": "? {0} C => {0} c | {0} {0} R value={0} last",
+            "alternatives": []
+          },
+          {
+            "id": "dq9",
+            "question": [
+              "?",
+              "x12",
+              "H"
+            ],
+            "expected": null,
+            "answerable": false,
+            "predicted": null,
+            "status": "correct_rejection",
+            "confidence": 0.0,
+            "reason": "best_hypotheses_abstain",
+            "relation": "? {0} H => {0} h | {0} {0} R value={0} previous",
+            "alternatives": []
+          }
+        ]
+      },
+      "final_test": {
+        "total": 12,
+        "correct": 10,
+        "wrong": 0,
+        "unknown": 0,
+        "correct_rejection": 2,
+        "hallucination": 0,
+        "answerable_total": 10,
+        "rejection_total": 2,
+        "accuracy_answered": 1.0,
+        "accuracy_answerable_all": 1.0,
+        "rejection_accuracy": 1.0,
+        "accuracy_all": 1.0,
+        "calibration_samples": 10,
+        "calibration": [
+          {
+            "confidence": 1.0,
+            "count": 10.0,
+            "observed_accuracy": 1.0,
+            "monotone_accuracy": 1.0,
+            "raw_monotonic": true
+          }
+        ],
+        "errors": [],
+        "unknowns": [],
+        "rejections": [
+          {
+            "id": "q52",
+            "question": [
+              "?",
+              "x04",
+              "H"
+            ],
+            "expected": null,
+            "answerable": false,
+            "predicted": null,
+            "status": "correct_rejection",
+            "confidence": 0.0,
+            "reason": "best_hypotheses_abstain",
+            "relation": "? {0} H => {0} h | {0} {0} R value={0} previous",
+            "alternatives": []
+          },
+          {
+            "id": "q53",
+            "question": [
+              "?",
+              "x99",
+              "C"
+            ],
+            "expected": null,
+            "answerable": false,
+            "predicted": null,
+            "status": "correct_rejection",
+            "confidence": 0.0,
+            "reason": "best_hypotheses_abstain",
+            "relation": "? {0} C => {0} c | {0} {0} R value={0} last",
+            "alternatives": []
+          }
+        ]
+      },
+      "final_rows": [
+        {
+          "id": "q42",
+          "question": [
+            "?",
+            "x00",
+            "C"
+          ],
+          "expected": [
+            "z02",
+            "c"
+          ],
+          "answerable": true,
+          "predicted": [
+            "z02",
+            "c"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "? {0} C => {0} c | {0} {0} R value={0} last",
+          "alternatives": []
+        },
+        {
+          "id": "q43",
+          "question": [
+            "?",
+            "x06",
+            "C"
+          ],
+          "expected": [
+            "z00",
+            "c"
+          ],
+          "answerable": true,
+          "predicted": [
+            "z00",
+            "c"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "? {0} C => {0} c | {0} {0} R value={0} last",
+          "alternatives": []
+        },
+        {
+          "id": "q44",
+          "question": [
+            "?",
+            "x03",
+            "C"
+          ],
+          "expected": [
+            "z04",
+            "c"
+          ],
+          "answerable": true,
+          "predicted": [
+            "z04",
+            "c"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "? {0} C => {0} c | {0} {0} R value={0} last",
+          "alternatives": []
+        },
+        {
+          "id": "q45",
+          "question": [
+            "?",
+            "x01",
+            "H"
+          ],
+          "expected": [
+            "z00",
+            "h"
+          ],
+          "answerable": true,
+          "predicted": [
+            "z00",
+            "h"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "? {0} H => {0} h | {0} {0} R value={0} previous",
+          "alternatives": []
+        },
+        {
+          "id": "q46",
+          "question": [
+            "?",
+            "z02",
+            "I"
+          ],
+          "expected": [
+            "x08",
+            "&",
+            "x05",
+            "&",
+            "x04",
+            "&",
+            "x00",
+            "i"
+          ],
+          "answerable": true,
+          "predicted": [
+            "x08",
+            "&",
+            "x05",
+            "&",
+            "x04",
+            "&",
+            "x00",
+            "i"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "? {0} I => {0} i | {0} {0} R value={0} last",
+          "alternatives": []
+        },
+        {
+          "id": "q47",
+          "question": [
+            "?",
+            "z04",
+            "I"
+          ],
+          "expected": [
+            "x03",
+            "i"
+          ],
+          "answerable": true,
+          "predicted": [
+            "x03",
+            "i"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "? {0} I => {0} i | {0} {0} R value={0} last",
+          "alternatives": []
+        },
+        {
+          "id": "q48",
+          "question": [
+            "?",
+            "z05",
+            "I"
+          ],
+          "expected": [
+            "x01",
+            "i"
+          ],
+          "answerable": true,
+          "predicted": [
+            "x01",
+            "i"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "? {0} I => {0} i | {0} {0} R value={0} last",
+          "alternatives": []
+        },
+        {
+          "id": "q49",
+          "question": [
+            "?",
+            "z00",
+            "I"
+          ],
+          "expected": [
+            "x06",
+            "i"
+          ],
+          "answerable": true,
+          "predicted": [
+            "x06",
+            "i"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "? {0} I => {0} i | {0} {0} R value={0} last",
+          "alternatives": []
+        },
+        {
+          "id": "q50",
+          "question": [
+            "?",
+            "z02",
+            "x04",
+            "P"
+          ],
+          "expected": [
+            "y"
+          ],
+          "answerable": true,
+          "predicted": [
+            "y"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "? {0} {0} P => {0} | {0} {0} R value={0} choice",
+          "alternatives": []
+        },
+        {
+          "id": "q51",
+          "question": [
+            "?",
+            "z01",
+            "x04",
+            "P"
+          ],
+          "expected": [
+            "n"
+          ],
+          "answerable": true,
+          "predicted": [
+            "n"
+          ],
+          "status": "correct",
+          "confidence": 1.0,
+          "reason": "generated",
+          "relation": "? {0} {0} P => {0} | {0} {0} R value={0} choice",
+          "alternatives": []
+        },
+        {
+          "id": "q52",
+          "question": [
+            "?",
+            "x04",
+            "H"
+          ],
+          "expected": null,
+          "answerable": false,
+          "predicted": null,
+          "status": "correct_rejection",
+          "confidence": 0.0,
+          "reason": "best_hypotheses_abstain",
+          "relation": "? {0} H => {0} h | {0} {0} R value={0} previous",
+          "alternatives": []
+        },
+        {
+          "id": "q53",
+          "question": [
+            "?",
+            "x99",
+            "C"
+          ],
+          "expected": null,
+          "answerable": false,
+          "predicted": null,
+          "status": "correct_rejection",
+          "confidence": 0.0,
+          "reason": "best_hypotheses_abstain",
+          "relation": "? {0} C => {0} c | {0} {0} R value={0} last",
+          "alternatives": []
+        }
+      ],
+      "reason_counts": [
+        {
+          "status": "correct",
+          "reason": "generated",
+          "count": 10
+        },
+        {
+          "status": "correct_rejection",
+          "reason": "best_hypotheses_abstain",
+          "count": 2
+        }
+      ],
+      "stream_next_unit": {
+        "A": {
+          "accuracy": 0.2972972972972973,
+          "coverage": 0.8648648648648649,
+          "transitions": 37.0
+        },
+        "A+B": {
+          "accuracy": 0.2972972972972973,
+          "coverage": 0.8648648648648649,
+          "transitions": 37.0
+        },
+        "A+B+C": {
+          "accuracy": 0.2972972972972973,
+          "coverage": 0.8648648648648649,
+          "transitions": 37.0
+        }
+      },
+      "statistics_after_test_facts": {
+        "stream": {
+          "units": 50,
+          "merges": 15,
+          "classes": 1,
+          "class_crystal_units": 37,
+          "exact_contexts": 30,
+          "class_contexts": 3
+        },
+        "dialogue": {
+          "relations": 43,
+          "active_schemas": 8,
+          "cells": 18,
+          "versions": 36,
+          "cell_queries": 222,
+          "cell_candidate_visits": 88,
+          "mean_cell_candidates": 0.3963963963963964,
+          "relation_queries": 12,
+          "relation_candidate_visits": 516,
+          "mean_relation_candidates": 43.0
+        }
+      },
+      "relations": [
+        {
+          "signature": "? {0} {0} => {0} c | {0} {0} R value={0} last",
+          "support": 9,
+          "leave_one_out": [
+            9,
+            9
+          ],
+          "constraints": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => {0} h | {0} {0} R value={0} previous",
+          "support": 4,
+          "leave_one_out": [
+            4,
+            4
+          ],
+          "constraints": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => {0} i | {0} {0} R value={0} last",
+          "support": 4,
+          "leave_one_out": [
+            4,
+            4
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => {0} i | {0} {0} R value={0} majority",
+          "support": 4,
+          "leave_one_out": [
+            4,
+            4
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => z00 {0} | z00 {0} R value={0} choice",
+          "support": 3,
+          "leave_one_out": [
+            2,
+            3
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => z00 {0} | z02 {0} R value={0} choice",
+          "support": 3,
+          "leave_one_out": [
+            2,
+            3
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => z00 {0} | z02 {0} R value={0} choice",
+          "support": 3,
+          "leave_one_out": [
+            2,
+            3
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => z01 {0} | z01 {0} R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => z01 {0} | z01 {0} R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => z01 {0} | z01 {0} R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => z01 {0} | z01 {0} R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => z03 {0} | z00 {0} R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => z03 {0} | z00 {0} R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => z03 {0} | z03 {0} R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => z03 {0} | z03 {0} R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => z03 {0} | z03 {0} R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} => z03 {0} | z03 {0} R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} C => {0} c | {0} {0} R value={0} last",
+          "support": 9,
+          "leave_one_out": [
+            9,
+            9
+          ],
+          "constraints": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} P => {0} | {0} {0} R value={0} choice",
+          "support": 6,
+          "leave_one_out": [
+            6,
+            6
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} {0} P => {0} | {0} {0} R value={0} choice",
+          "support": 6,
+          "leave_one_out": [
+            6,
+            6
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} H => {0} h | {0} {0} R value={0} previous",
+          "support": 4,
+          "leave_one_out": [
+            4,
+            4
+          ],
+          "constraints": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} I => {0} i | {0} {0} R value={0} last",
+          "support": 4,
+          "leave_one_out": [
+            4,
+            4
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} I => {0} i | {0} {0} R value={0} majority",
+          "support": 4,
+          "leave_one_out": [
+            4,
+            4
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? z00 {0} P => {0} | z00 {0} R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? z00 {0} P => {0} | z00 {0} R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? z00 {0} P => {0} | z02 {0} R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? z00 {0} P => {0} | z02 {0} R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x00 P => {0} | {0} x00 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x00 P => {0} | {0} x00 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x00 P => {0} | {0} x00 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x00 P => {0} | {0} x00 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x00 P => {0} | {0} x06 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x00 P => {0} | {0} x06 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x01 P => {0} | {0} x00 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x01 P => {0} | {0} x00 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x01 P => {0} | {0} x03 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x01 P => {0} | {0} x03 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x01 P => {0} | {0} x06 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x01 P => {0} | {0} x06 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x03 P => {0} | {0} x03 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x03 P => {0} | {0} x03 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x03 P => {0} | {0} x03 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "signature": "? {0} x03 P => {0} | {0} x03 R value={0} choice",
+          "support": 2,
+          "leave_one_out": [
+            0,
+            2
+          ],
+          "constraints": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "audit": {
+    "supplied_kelvani_probe_hits": [
+      "kristal/dialogue.py:276:                    # Do not use alphabetic order to hide an unresolved choice",
+      "kristal/history.py:140:            # An unconstrained set query inherently has to enumerate its output.",
+      "kristal/model.py:57:    Gold answers are never added to memory.  Each question is answered at its",
+      "kristal/patterns.py:197:    Two is not a tuned threshold: it is the logical minimum needed to observe"
+    ],
+    "language_token_hits": [
+      "kristal/audit.py:18:            patterns.write(atom + \"\\n\")",
+      "kristal/audit.py:23:                \"-R\",",
+      "kristal/audit.py:24:                \"-n\",",
+      "kristal/audit.py:78:        \"grep_command\": \"grep -R -n -F -w -f <data-vocabulary> --include=*.py <source-root>\",",
+      "kristal/io.py:1:\"\"\"JSONL record I/O.  Keys are file-format metadata, not linguistic rules.\"\"\"",
+      "kristal/stream.py:198:        if mode == \"A+B+C\" and class_crystal in self.by_crystal_class:",
+      "kristal/stream.py:251:        totals = {mode: [0, 0, 0] for mode in (\"A\", \"A+B\", \"A+B+C\")}"
+    ],
+    "structural_findings": [
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/calibration.py",
+        "line": 94,
+        "source": "group[0] += 1.0"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/calibration.py",
+        "line": 95,
+        "source": "group[1] += float(correct)"
+      },
+      {
+        "kind": "numeric_length_comparison",
+        "file": "kristal/calibration.py",
+        "line": 70,
+        "source": "while len(blocks) > 1 and blocks[-2].mean > blocks[-1].mean:"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/calibration.py",
+        "line": 97,
+        "source": "{\"confidence\": score, \"count\": values[0], \"correct\": values[1]}"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/calibration.py",
+        "line": 97,
+        "source": "{\"confidence\": score, \"count\": values[0], \"correct\": values[1]}"
+      },
+      {
+        "kind": "numeric_length_comparison",
+        "file": "kristal/calibration.py",
+        "line": 37,
+        "source": "while len(blocks) > 1 and blocks[-2].mean > blocks[-1].mean:"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/dialogue.py",
+        "line": 55,
+        "source": "order: str = ORDERS[0]"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/dialogue.py",
+        "line": 173,
+        "source": "best = predictions[0][0]"
+      },
+      {
+        "kind": "numeric_length_comparison",
+        "file": "kristal/dialogue.py",
+        "line": 180,
+        "source": "if len(distinct) > 1:"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/dialogue.py",
+        "line": 503,
+        "source": "base.order = ORDERS[0]"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/dialogue.py",
+        "line": 173,
+        "source": "best = predictions[0][0]"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/dialogue.py",
+        "line": 378,
+        "source": "question_slots = group[0].question"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/dialogue.py",
+        "line": 379,
+        "source": "answer_slots = group[0].answer"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/dialogue.py",
+        "line": 499,
+        "source": "value = item.answer[0]"
+      },
+      {
+        "kind": "numeric_length_comparison",
+        "file": "kristal/dialogue.py",
+        "line": 267,
+        "source": "if len(bound) < 2:"
+      },
+      {
+        "kind": "numeric_length_comparison",
+        "file": "kristal/dialogue.py",
+        "line": 524,
+        "source": "if len(values) > 1:"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/dialogue.py",
+        "line": 275,
+        "source": "best_quality = candidates[0].quality()"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/dialogue.py",
+        "line": 170,
+        "source": "item[0].signature(),"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/dialogue.py",
+        "line": 169,
+        "source": "tuple(-value for value in item[0].quality()),"
+      },
+      {
+        "kind": "numeric_length_comparison",
+        "file": "kristal/history.py",
+        "line": 209,
+        "source": "if len(values) == 1:"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/history.py",
+        "line": 211,
+        "source": "first, second = values[0], values[1]"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/history.py",
+        "line": 211,
+        "source": "first, second = values[0], values[1]"
+      },
+      {
+        "kind": "numeric_length_comparison",
+        "file": "kristal/history.py",
+        "line": 42,
+        "source": "if len(visible) < 2:"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/history.py",
+        "line": 46,
+        "source": "return visible[0].value"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/history.py",
+        "line": 210,
+        "source": "return {()} if expected == values[0] else set()"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/model.py",
+        "line": 71,
+        "source": "events.sort(key=lambda item: (item[0], item[1]))"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/model.py",
+        "line": 71,
+        "source": "events.sort(key=lambda item: (item[0], item[1]))"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/patterns.py",
+        "line": 121,
+        "source": "costs[row][0] = row"
+      },
+      {
+        "kind": "numeric_length_comparison",
+        "file": "kristal/patterns.py",
+        "line": 220,
+        "source": "if len(members) >= 2:"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/patterns.py",
+        "line": 123,
+        "source": "costs[0][column] = column"
+      },
+      {
+        "kind": "numeric_length_comparison",
+        "file": "kristal/patterns.py",
+        "line": 175,
+        "source": "if len(region) < 2 or not any(isinstance(part, Slot) for part in region):"
+      },
+      {
+        "kind": "numeric_length_comparison",
+        "file": "kristal/stream.py",
+        "line": 134,
+        "source": "while len(clusters) > 1:"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 191,
+        "source": "return max(counts.items(), key=lambda item: (item[1], -item[0]))[0]"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 65,
+        "source": "model.rules.append((pair[0], pair[1], replacement))"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 65,
+        "source": "model.rules.append((pair[0], pair[1], replacement))"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 67,
+        "source": "_replace_pair(sequence, pair[0], pair[1], replacement)"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 67,
+        "source": "_replace_pair(sequence, pair[0], pair[1], replacement)"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 263,
+        "source": "totals[mode][1] += 1"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 92,
+        "source": "and encoded[index][0] == left"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 93,
+        "source": "and encoded[index + 1][0] == right"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 265,
+        "source": "totals[mode][2] += 1"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 267,
+        "source": "totals[mode][0] += 1"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 58,
+        "source": "pair, count = max(pairs.items(), key=lambda item: (item[1], item[0]))"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 58,
+        "source": "pair, count = max(pairs.items(), key=lambda item: (item[1], item[0]))"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 95,
+        "source": "output.append((replacement, encoded[index][1], encoded[index + 1][2]))"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 95,
+        "source": "output.append((replacement, encoded[index][1], encoded[index + 1][2]))"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 191,
+        "source": "return max(counts.items(), key=lambda item: (item[1], -item[0]))[0]"
+      },
+      {
+        "kind": "constant_subscript",
+        "file": "kristal/stream.py",
+        "line": 191,
+        "source": "return max(counts.items(), key=lambda item: (item[1], -item[0]))[0]"
+      }
+    ],
+    "grep_command": "grep -R -n -F -w -f <data-vocabulary> --include=*.py <source-root>"
+  }
+}

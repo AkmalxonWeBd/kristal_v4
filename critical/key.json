@@ -1,0 +1,20 @@
+{
+  "created_before_execution": true,
+  "dataset": "independent abstract adversarial set; not Kelvani",
+  "answers": [
+    {"id":"t01","expected":["AC","w1"],"reason":"the later correction wins"},
+    {"id":"t02","expected":["AP","w9"],"reason":"the value immediately before the correction"},
+    {"id":"t03","expected":["AC","w8"],"reason":"incrementally added state"},
+    {"id":"t04","expected":["AP","w0"],"reason":"history before the newly added state"},
+    {"id":"t05","expected":["AC","w","ten","north"],"reason":"two-token owner and three-token value"},
+    {"id":"t06","expected":["AC","w","eleven","far","east"],"reason":"three-token owner and four-token value"},
+    {"id":"t07","expected":["AI","u0","&","u4","&","u5","&","u9"],"reason":"unseen four-member combination"},
+    {"id":"t08","expected":["AI","u","ten"],"reason":"multi-token inverse value and owner"},
+    {"id":"t09","expected":["AI","u","eleven","extra"],"reason":"longer inverse value and owner"},
+    {"id":"t10","expected":["-"],"reason":"the contradictory value was corrected"},
+    {"id":"t11","expected":["+"],"reason":"the corrected value is current"},
+    {"id":"t12","expected":null,"reason":"no earlier value exists"},
+    {"id":"t13","expected":null,"reason":"no current owner remains at the corrected value"},
+    {"id":"t14","expected":null,"reason":"unknown owner"}
+  ]
+}

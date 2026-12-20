@@ -1,0 +1,10 @@
+{"type": "fact", "text": ["R", "x11", "z11"], "section": "d", "id": "df0"}
+{"type": "fact", "text": ["R", "x11", "z12"], "section": "d", "id": "df1"}
+{"type": "fact", "text": ["R", "x12", "z13"], "section": "d", "id": "df2"}
+{"type": "qa", "question": ["C", "x11", "?"], "answer": ["c", "z12"], "section": "d", "id": "dq3"}
+{"type": "qa", "question": ["H", "x11", "?"], "answer": ["h", "z11"], "section": "d", "id": "dq4"}
+{"type": "qa", "question": ["I", "z12", "?"], "answer": ["i", "x11"], "section": "d", "id": "dq5"}
+{"type": "qa", "question": ["P", "x12", "z13", "?"], "answer": ["y"], "section": "d", "id": "dq6"}
+{"type": "qa", "question": ["P", "x12", "z14", "?"], "answer": ["n"], "section": "d", "id": "dq7"}
+{"type": "qa", "question": ["C", "x98", "?"], "answer": null, "section": "d", "id": "dq8"}
+{"type": "qa", "question": ["H", "x12", "?"], "answer": null, "section": "d", "id": "dq9"}

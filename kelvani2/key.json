@@ -1,0 +1,28 @@
+{
+  "created_before_model_execution": true,
+  "unknown_token": "sho",
+  "empty_result_tokens": ["sar", "nulra"],
+  "answers": [
+    {"id":"k01","expected":["sar","avo","ul","beko","ul","cenu","ul","qari"],"kind":"answer","new_sentence":true},
+    {"id":"k02","expected":["sar","falo","ul","henu","ul","ilvo"],"kind":"answer","new_sentence":true},
+    {"id":"k03","expected":["sar","dori","ul","gisa"],"kind":"answer","new_sentence":true},
+    {"id":"k04","expected":["sar","nulra"],"kind":"empty","new_sentence":false},
+    {"id":"k05","expected":["sar","nulra"],"kind":"empty","new_sentence":false},
+    {"id":"k06","expected":["sar","kemu","ul","osel"],"kind":"answer","new_sentence":true},
+    {"id":"k07","expected":["avo","urta","mora"],"kind":"answer","new_sentence":true},
+    {"id":"k08","expected":["avo","emra","dumora"],"kind":"answer","new_sentence":true},
+    {"id":"k09","expected":["cenu","emra","mora"],"kind":"answer","new_sentence":true},
+    {"id":"k10","expected":["cenu","olki","dumora"],"kind":"answer","new_sentence":true},
+    {"id":"k11","expected":["avo","mip","iv","sana"],"kind":"answer","new_sentence":true},
+    {"id":"k12","expected":["avo","mip","har","dusana"],"kind":"answer","new_sentence":true},
+    {"id":"k13","expected":["beko","mip","fes","sana"],"kind":"answer","new_sentence":true},
+    {"id":"k14","expected":["beko","mip","dra-nul","dusana"],"kind":"answer","new_sentence":true},
+    {"id":"k15","expected":["zha"],"kind":"answer","new_sentence":false},
+    {"id":"k16","expected":["khaza"],"kind":"answer","new_sentence":false},
+    {"id":"k17","expected":null,"kind":"unknown","new_sentence":false},
+    {"id":"k18","expected":null,"kind":"unknown","new_sentence":false},
+    {"id":"k19","expected":["qari","emra","mora"],"kind":"answer","new_sentence":true},
+    {"id":"k20","expected":["qari","sola","gol","sana"],"kind":"answer","new_sentence":true},
+    {"id":"k21","expected":null,"kind":"unknown","new_sentence":false}
+  ]
+}

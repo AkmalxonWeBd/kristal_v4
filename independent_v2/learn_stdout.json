@@ -1,0 +1,127 @@
+{
+  "status": "induction_complete_not_test_evaluation",
+  "input_facts": 18,
+  "input_dialogues": 20,
+  "statistics": {
+    "stream": {
+      "units": 57,
+      "merges": 17,
+      "classes": 1,
+      "class_crystal_units": 35,
+      "exact_contexts": 33,
+      "class_contexts": 1
+    },
+    "dialogue": {
+      "relations": 14,
+      "active_schemas": 3,
+      "cells": 12,
+      "versions": 20,
+      "cell_queries": 0,
+      "cell_candidate_visits": 0,
+      "mean_cell_candidates": 0.0,
+      "relation_queries": 0,
+      "relation_candidate_visits": 0,
+      "mean_relation_candidates": 0.0
+    }
+  },
+  "relations": [
+    {
+      "relation": "lc {0} : => L {0} | g {0} => {0} value={1} last",
+      "support": 5,
+      "leave_one_out_correct": 5,
+      "leave_one_out_total": 5,
+      "uncalibrated_confidence": 1.0
+    },
+    {
+      "relation": "lp : {0} => P {0} | g {0} => {0} value={1} previous",
+      "support": 4,
+      "leave_one_out_correct": 4,
+      "leave_one_out_total": 4,
+      "uncalibrated_confidence": 1.0
+    },
+    {
+      "relation": "ri {0} &? => R {0} | g {0} => {0} value={1} last",
+      "support": 4,
+      "leave_one_out_correct": 3,
+      "leave_one_out_total": 4,
+      "uncalibrated_confidence": 0.875
+    },
+    {
+      "relation": "ri {0} &? => R {0} | g {0} => {0} value={1} majority",
+      "support": 4,
+      "leave_one_out_correct": 3,
+      "leave_one_out_total": 4,
+      "uncalibrated_confidence": 0.875
+    },
+    {
+      "relation": "ec {0} {0} ? => {0} | h {0} <= {0} value={0} choice",
+      "support": 4,
+      "leave_one_out_correct": 4,
+      "leave_one_out_total": 4,
+      "uncalibrated_confidence": 1.0
+    },
+    {
+      "relation": "ec {0} {0} ? => {0} | h {0} <= {0} value={0} choice",
+      "support": 4,
+      "leave_one_out_correct": 4,
+      "leave_one_out_total": 4,
+      "uncalibrated_confidence": 1.0
+    },
+    {
+      "relation": "oc {0} : => O {0} | h {0} <= {0} value={0} last",
+      "support": 3,
+      "leave_one_out_correct": 3,
+      "leave_one_out_total": 3,
+      "uncalibrated_confidence": 1.0
+    },
+    {
+      "relation": "oc {0} : => O {0} | h {0} <= {0} value={0} majority",
+      "support": 3,
+      "leave_one_out_correct": 3,
+      "leave_one_out_total": 3,
+      "uncalibrated_confidence": 1.0
+    },
+    {
+      "relation": "ec b0 {0} ? => {0} | h {0} <= b0 value={0} choice",
+      "support": 2,
+      "leave_one_out_correct": 0,
+      "leave_one_out_total": 2,
+      "uncalibrated_confidence": 0.5
+    },
+    {
+      "relation": "ec b0 {0} ? => {0} | h {0} <= b0 value={0} choice",
+      "support": 2,
+      "leave_one_out_correct": 0,
+      "leave_one_out_total": 2,
+      "uncalibrated_confidence": 0.5
+    },
+    {
+      "relation": "ec b0 {0} ? => {0} | h {0} <= b0 value={0} choice",
+      "support": 2,
+      "leave_one_out_correct": 0,
+      "leave_one_out_total": 2,
+      "uncalibrated_confidence": 0.5
+    },
+    {
+      "relation": "ec b0 {0} ? => {0} | h {0} <= b0 value={0} choice",
+      "support": 2,
+      "leave_one_out_correct": 0,
+      "leave_one_out_total": 2,
+      "uncalibrated_confidence": 0.5
+    },
+    {
+      "relation": "ec b1 {0} ? => {0} | h {0} <= b0 value={0} choice",
+      "support": 2,
+      "leave_one_out_correct": 0,
+      "leave_one_out_total": 2,
+      "uncalibrated_confidence": 0.5
+    },
+    {
+      "relation": "ec b1 {0} ? => {0} | h {0} <= b0 value={0} choice",
+      "support": 2,
+      "leave_one_out_correct": 0,
+      "leave_one_out_total": 2,
+      "uncalibrated_confidence": 0.5
+    }
+  ]
+}

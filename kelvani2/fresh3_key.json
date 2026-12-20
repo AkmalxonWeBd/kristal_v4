@@ -1,0 +1,438 @@
+{
+  "created_before_model_execution": true,
+  "unknown_token": "sho",
+  "empty_result_tokens": [
+    "sar",
+    "nulra"
+  ],
+  "training_file": "kelvani2/train_round3.jsonl",
+  "answers": [
+    {
+      "id": "f01",
+      "expected": [
+        "sar",
+        "avo",
+        "ul",
+        "beko",
+        "ul",
+        "cenu",
+        "ul",
+        "riga"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f02",
+      "expected": [
+        "sar",
+        "falo",
+        "ul",
+        "henu",
+        "ul",
+        "ilvo",
+        "ul",
+        "osel"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f03",
+      "expected": [
+        "sar",
+        "jara",
+        "ul",
+        "liso",
+        "ul",
+        "pira"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f04",
+      "expected": [
+        "sar",
+        "kemu",
+        "ul",
+        "gisa"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f05",
+      "expected": [
+        "sar",
+        "nulra"
+      ],
+      "kind": "empty",
+      "new_form": false
+    },
+    {
+      "id": "f06",
+      "expected": [
+        "sar",
+        "efan"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f07",
+      "expected": null,
+      "kind": "unknown",
+      "new_form": false
+    },
+    {
+      "id": "f08",
+      "expected": [
+        "efan",
+        "naru",
+        "mora"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f09",
+      "expected": [
+        "efan",
+        "olki",
+        "dumora"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f10",
+      "expected": [
+        "gisa",
+        "zilo",
+        "mora"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f11",
+      "expected": [
+        "gisa",
+        "urta",
+        "dumora"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f12",
+      "expected": [
+        "henu",
+        "vesu",
+        "mora"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f13",
+      "expected": [
+        "henu",
+        "olki",
+        "dumora"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f14",
+      "expected": [
+        "jara",
+        "mip",
+        "dra-nul",
+        "sana"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f15",
+      "expected": [
+        "jara",
+        "mip",
+        "fes",
+        "dusana"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f16",
+      "expected": [
+        "kemu",
+        "sola",
+        "dra",
+        "sana"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f17",
+      "expected": [
+        "kemu",
+        "sola",
+        "har",
+        "dusana"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f18",
+      "expected": [
+        "riga",
+        "naru",
+        "moranne"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f19",
+      "expected": [
+        "riga",
+        "mip",
+        "iv",
+        "sananne"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f20",
+      "expected": [
+        "meko",
+        "tiva",
+        "moranne"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f21",
+      "expected": [
+        "meko",
+        "sola",
+        "gol",
+        "sananne"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f22",
+      "expected": [
+        "khaza"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f23",
+      "expected": [
+        "zha"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f24",
+      "expected": [
+        "khaza"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f25",
+      "expected": [
+        "zha"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f26",
+      "expected": [
+        "khaza"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f27",
+      "expected": [
+        "zha"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f28",
+      "expected": [
+        "khaza"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f29",
+      "expected": [
+        "zha"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f30",
+      "expected": [
+        "khaza"
+      ],
+      "kind": "answer",
+      "new_form": false
+    },
+    {
+      "id": "f31",
+      "expected": null,
+      "kind": "unknown",
+      "new_form": false
+    },
+    {
+      "id": "f32",
+      "expected": null,
+      "kind": "unknown",
+      "new_form": false
+    },
+    {
+      "id": "f33",
+      "expected": [
+        "efan",
+        "naru",
+        "mora"
+      ],
+      "kind": "answer",
+      "new_form": true
+    },
+    {
+      "id": "f34",
+      "expected": [
+        "efan",
+        "olki",
+        "dumora"
+      ],
+      "kind": "answer",
+      "new_form": true
+    },
+    {
+      "id": "f35",
+      "expected": [
+        "jara",
+        "mip",
+        "dra-nul",
+        "sana"
+      ],
+      "kind": "answer",
+      "new_form": true
+    },
+    {
+      "id": "f36",
+      "expected": [
+        "jara",
+        "mip",
+        "fes",
+        "dusana"
+      ],
+      "kind": "answer",
+      "new_form": true
+    },
+    {
+      "id": "f37",
+      "expected": [
+        "sar",
+        "avo",
+        "ul",
+        "beko",
+        "ul",
+        "cenu",
+        "ul",
+        "riga"
+      ],
+      "kind": "answer",
+      "new_form": true
+    },
+    {
+      "id": "f38",
+      "expected": [
+        "sar",
+        "nulra"
+      ],
+      "kind": "empty",
+      "new_form": true
+    },
+    {
+      "id": "f39",
+      "expected": [
+        "riga",
+        "naru",
+        "moranne"
+      ],
+      "kind": "answer",
+      "new_form": true
+    },
+    {
+      "id": "f40",
+      "expected": [
+        "riga",
+        "mip",
+        "iv",
+        "sananne"
+      ],
+      "kind": "answer",
+      "new_form": true
+    },
+    {
+      "id": "f41",
+      "expected": [
+        "zha"
+      ],
+      "kind": "answer",
+      "new_form": true
+    },
+    {
+      "id": "f42",
+      "expected": [
+        "zha"
+      ],
+      "kind": "answer",
+      "new_form": true
+    },
+    {
+      "id": "f43",
+      "expected": [
+        "zha"
+      ],
+      "kind": "answer",
+      "new_form": true
+    },
+    {
+      "id": "f44",
+      "expected": [
+        "zha"
+      ],
+      "kind": "answer",
+      "new_form": true
+    }
+  ]
+}

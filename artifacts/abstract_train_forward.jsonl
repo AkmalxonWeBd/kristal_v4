@@ -1,0 +1,40 @@
+{"type": "fact", "text": ["R", "x00", "z00"], "section": "s", "id": "f0"}
+{"type": "fact", "text": ["R", "x01", "z00"], "section": "s", "id": "f1"}
+{"type": "fact", "text": ["R", "x02", "z01"], "section": "s", "id": "f2"}
+{"type": "fact", "text": ["R", "x03", "z01"], "section": "s", "id": "f3"}
+{"type": "fact", "text": ["R", "x04", "z02"], "section": "s", "id": "f4"}
+{"type": "fact", "text": ["R", "x05", "z02"], "section": "s", "id": "f5"}
+{"type": "fact", "text": ["R", "x06", "z03"], "section": "s", "id": "f6"}
+{"type": "fact", "text": ["R", "x07", "z03"], "section": "s", "id": "f7"}
+{"type": "fact", "text": ["R", "x09", "z06"], "section": "s", "id": "f8"}
+{"type": "fact", "text": ["R", "x10", "z09"], "section": "s", "id": "f9"}
+{"type": "fact", "text": ["R", "x00", "z02"], "section": "s", "id": "f10"}
+{"type": "fact", "text": ["R", "x03", "z04"], "section": "s", "id": "f11"}
+{"type": "fact", "text": ["R", "x06", "z00"], "section": "s", "id": "f12"}
+{"type": "fact", "text": ["R", "x09", "z07"], "section": "s", "id": "f13"}
+{"type": "fact", "text": ["R", "x09", "z08"], "section": "s", "id": "f14"}
+{"type": "fact", "text": ["R", "x10", "z09"], "section": "s", "id": "f15"}
+{"type": "fact", "text": ["R", "x10", "z10"], "section": "s", "id": "f16"}
+{"type": "qa", "question": ["C", "x01", "?"], "answer": ["c", "z00"], "section": "s", "id": "q17"}
+{"type": "qa", "question": ["C", "x02", "?"], "answer": ["c", "z01"], "section": "s", "id": "q18"}
+{"type": "qa", "question": ["C", "x04", "?"], "answer": ["c", "z02"], "section": "s", "id": "q19"}
+{"type": "qa", "question": ["C", "x07", "?"], "answer": ["c", "z03"], "section": "s", "id": "q20"}
+{"type": "qa", "question": ["C", "x00", "?"], "answer": ["c", "z02"], "section": "s", "id": "q21"}
+{"type": "qa", "question": ["C", "x03", "?"], "answer": ["c", "z04"], "section": "s", "id": "q22"}
+{"type": "qa", "question": ["C", "x06", "?"], "answer": ["c", "z00"], "section": "s", "id": "q23"}
+{"type": "qa", "question": ["C", "x09", "?"], "answer": ["c", "z08"], "section": "s", "id": "q24"}
+{"type": "qa", "question": ["C", "x10", "?"], "answer": ["c", "z10"], "section": "s", "id": "q25"}
+{"type": "qa", "question": ["H", "x00", "?"], "answer": ["h", "z00"], "section": "s", "id": "q26"}
+{"type": "qa", "question": ["H", "x03", "?"], "answer": ["h", "z01"], "section": "s", "id": "q27"}
+{"type": "qa", "question": ["H", "x06", "?"], "answer": ["h", "z03"], "section": "s", "id": "q28"}
+{"type": "qa", "question": ["H", "x09", "?"], "answer": ["h", "z07"], "section": "s", "id": "q29"}
+{"type": "qa", "question": ["I", "z02", "?"], "answer": ["i", "x00", "&", "x04", "&", "x05"], "section": "s", "id": "q30"}
+{"type": "qa", "question": ["I", "z01", "?"], "answer": ["i", "x02"], "section": "s", "id": "q31"}
+{"type": "qa", "question": ["I", "z00", "?"], "answer": ["i", "x01", "&", "x06"], "section": "s", "id": "q32"}
+{"type": "qa", "question": ["I", "z03", "?"], "answer": ["i", "x07"], "section": "s", "id": "q33"}
+{"type": "qa", "question": ["P", "x01", "z00", "?"], "answer": ["y"], "section": "s", "id": "q34"}
+{"type": "qa", "question": ["P", "x01", "z01", "?"], "answer": ["n"], "section": "s", "id": "q35"}
+{"type": "qa", "question": ["P", "x00", "z02", "?"], "answer": ["y"], "section": "s", "id": "q36"}
+{"type": "qa", "question": ["P", "x00", "z00", "?"], "answer": ["n"], "section": "s", "id": "q37"}
+{"type": "qa", "question": ["P", "x03", "z04", "?"], "answer": ["y"], "section": "s", "id": "q38"}
+{"type": "qa", "question": ["P", "x03", "z01", "?"], "answer": ["n"], "section": "s", "id": "q39"}

@@ -1,0 +1,21 @@
+{
+  "created_before_execution": true,
+  "dataset": "new independent two-relation abstract corpus; not Kelvani",
+  "answers": [
+    {"id":"n01","expected":["L","q1"]},
+    {"id":"n02","expected":["P","q8"]},
+    {"id":"n03","expected":["L","q9"]},
+    {"id":"n04","expected":["P","q0"]},
+    {"id":"n05","expected":["R","b0","++","b4","++","b7"]},
+    {"id":"n06","expected":["R","b1"]},
+    {"id":"n07","expected":["O","v2"]},
+    {"id":"n08","expected":["O","v5"]},
+    {"id":"n09","expected":["O","v","eight"]},
+    {"id":"n10","expected":["L","q","eight","west"]},
+    {"id":"n11","expected":["0"]},
+    {"id":"n12","expected":["1"]},
+    {"id":"n13","expected":null},
+    {"id":"n14","expected":null},
+    {"id":"n15","expected":null}
+  ]
+}

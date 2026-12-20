@@ -1,0 +1,1461 @@
+{
+  "total": 44,
+  "correct": 31,
+  "wrong": 1,
+  "unknown": 9,
+  "correct_rejection": 3,
+  "hallucination": 0,
+  "answerable_total": 41,
+  "rejection_total": 3,
+  "accuracy_answered": 0.96875,
+  "accuracy_answerable_all": 0.7560975609756098,
+  "rejection_accuracy": 1.0,
+  "accuracy_all": 0.7727272727272727,
+  "rows": [
+    {
+      "id": "f01",
+      "question": [
+        "emra",
+        "sav",
+        "moraqq"
+      ],
+      "expected": [
+        "sar",
+        "avo",
+        "ul",
+        "beko",
+        "ul",
+        "cenu",
+        "ul",
+        "riga"
+      ],
+      "answerable": true,
+      "predicted": [
+        "sar",
+        "avo",
+        "ul",
+        "beko",
+        "ul",
+        "cenu",
+        "ul",
+        "riga"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} sav moraqq => sar {0} | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f02",
+      "question": [
+        "vesu",
+        "sav",
+        "moraqq"
+      ],
+      "expected": [
+        "sar",
+        "falo",
+        "ul",
+        "henu",
+        "ul",
+        "ilvo",
+        "ul",
+        "osel"
+      ],
+      "answerable": true,
+      "predicted": [
+        "sar",
+        "falo",
+        "ul",
+        "henu",
+        "ul",
+        "ilvo",
+        "ul",
+        "osel"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} sav moraqq => sar {0} | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f03",
+      "question": [
+        "kera",
+        "sav",
+        "moraqq"
+      ],
+      "expected": [
+        "sar",
+        "jara",
+        "ul",
+        "liso",
+        "ul",
+        "pira"
+      ],
+      "answerable": true,
+      "predicted": [
+        "sar",
+        "jara",
+        "ul",
+        "liso",
+        "ul",
+        "pira"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} sav moraqq => sar {0} | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f04",
+      "question": [
+        "zilo",
+        "sav",
+        "moraqq"
+      ],
+      "expected": [
+        "sar",
+        "kemu",
+        "ul",
+        "gisa"
+      ],
+      "answerable": true,
+      "predicted": [
+        "sar",
+        "gisa",
+        "ul",
+        "kemu"
+      ],
+      "status": "wrong",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} sav moraqq => sar {0} | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f05",
+      "question": [
+        "tiva",
+        "sav",
+        "moraqq"
+      ],
+      "expected": [
+        "sar",
+        "nulra"
+      ],
+      "answerable": true,
+      "predicted": [
+        "sar",
+        "nulra"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} sav moraqq => sar {0} | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f06",
+      "question": [
+        "naru",
+        "sav",
+        "moraqq"
+      ],
+      "expected": [
+        "sar",
+        "efan"
+      ],
+      "answerable": true,
+      "predicted": [
+        "sar",
+        "efan"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} sav moraqq => sar {0} | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f07",
+      "question": [
+        "lexo",
+        "sav",
+        "moraqq"
+      ],
+      "expected": null,
+      "answerable": false,
+      "predicted": null,
+      "status": "correct_rejection",
+      "confidence": 0.0,
+      "reason": "selector_not_identified",
+      "relation": "{0} sav moraqq => sar {0} | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f08",
+      "question": [
+        "efan",
+        "lok",
+        "moraqq"
+      ],
+      "expected": [
+        "efan",
+        "naru",
+        "mora"
+      ],
+      "answerable": true,
+      "predicted": [
+        "efan",
+        "naru",
+        "mora"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} lok moraqq => {0} {1} mora | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f09",
+      "question": [
+        "efan",
+        "lok",
+        "dumoraqq"
+      ],
+      "expected": [
+        "efan",
+        "olki",
+        "dumora"
+      ],
+      "answerable": true,
+      "predicted": [
+        "efan",
+        "olki",
+        "dumora"
+      ],
+      "status": "correct",
+      "confidence": 1.0,
+      "reason": "generated",
+      "relation": "{0} lok dumoraqq => {0} {1} dumora | {0} {1} mora nai value={1} previous",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f10",
+      "question": [
+        "gisa",
+        "lok",
+        "moraqq"
+      ],
+      "expected": [
+        "gisa",
+        "zilo",
+        "mora"
+      ],
+      "answerable": true,
+      "predicted": [
+        "gisa",
+        "zilo",
+        "mora"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} lok moraqq => {0} {1} mora | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f11",
+      "question": [
+        "gisa",
+        "lok",
+        "dumoraqq"
+      ],
+      "expected": [
+        "gisa",
+        "urta",
+        "dumora"
+      ],
+      "answerable": true,
+      "predicted": [
+        "gisa",
+        "urta",
+        "dumora"
+      ],
+      "status": "correct",
+      "confidence": 1.0,
+      "reason": "generated",
+      "relation": "{0} lok dumoraqq => {0} {1} dumora | {0} {1} mora nai value={1} previous",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f12",
+      "question": [
+        "henu",
+        "lok",
+        "moraqq"
+      ],
+      "expected": [
+        "henu",
+        "vesu",
+        "mora"
+      ],
+      "answerable": true,
+      "predicted": [
+        "henu",
+        "vesu",
+        "mora"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} lok moraqq => {0} {1} mora | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f13",
+      "question": [
+        "henu",
+        "lok",
+        "dumoraqq"
+      ],
+      "expected": [
+        "henu",
+        "olki",
+        "dumora"
+      ],
+      "answerable": true,
+      "predicted": [
+        "henu",
+        "olki",
+        "dumora"
+      ],
+      "status": "correct",
+      "confidence": 1.0,
+      "reason": "generated",
+      "relation": "{0} lok dumoraqq => {0} {1} dumora | {0} {1} mora nai value={1} previous",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f14",
+      "question": [
+        "jara",
+        "mip",
+        "nab",
+        "sanaqq"
+      ],
+      "expected": [
+        "jara",
+        "mip",
+        "dra-nul",
+        "sana"
+      ],
+      "answerable": true,
+      "predicted": [
+        "jara",
+        "mip",
+        "dra-nul",
+        "sana"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} mip nab sanaqq => {0} mip {1} sana | {0} mip {1} sana nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f15",
+      "question": [
+        "jara",
+        "mip",
+        "nab",
+        "dusanaqq"
+      ],
+      "expected": [
+        "jara",
+        "mip",
+        "fes",
+        "dusana"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "selector_not_identified",
+      "relation": "",
+      "alternatives": [
+        [
+          "jara",
+          "sola",
+          "fes",
+          "dusana"
+        ],
+        [
+          "jara",
+          "sola",
+          "iv",
+          "dusana"
+        ]
+      ],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f16",
+      "question": [
+        "kemu",
+        "sola",
+        "nab",
+        "sanaqq"
+      ],
+      "expected": [
+        "kemu",
+        "sola",
+        "dra",
+        "sana"
+      ],
+      "answerable": true,
+      "predicted": [
+        "kemu",
+        "sola",
+        "dra",
+        "sana"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} sola nab sanaqq => {0} sola {1} sana | {0} sola {1} sana nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f17",
+      "question": [
+        "kemu",
+        "sola",
+        "nab",
+        "dusanaqq"
+      ],
+      "expected": [
+        "kemu",
+        "sola",
+        "har",
+        "dusana"
+      ],
+      "answerable": true,
+      "predicted": [
+        "kemu",
+        "sola",
+        "har",
+        "dusana"
+      ],
+      "status": "correct",
+      "confidence": 1.0,
+      "reason": "generated",
+      "relation": "{0} sola nab dusanaqq => {0} sola {1} dusana | {0} sola {1} sana nai value={1} previous",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f18",
+      "question": [
+        "riga",
+        "lok",
+        "moranneqq"
+      ],
+      "expected": [
+        "riga",
+        "naru",
+        "moranne"
+      ],
+      "answerable": true,
+      "predicted": [
+        "riga",
+        "naru",
+        "moranne"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} lok moranneqq => {0} {1} moranne | {0} {1} moranne nai value={0} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f19",
+      "question": [
+        "riga",
+        "mip",
+        "nab",
+        "sananneqq"
+      ],
+      "expected": [
+        "riga",
+        "mip",
+        "iv",
+        "sananne"
+      ],
+      "answerable": true,
+      "predicted": [
+        "riga",
+        "mip",
+        "iv",
+        "sananne"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} mip nab sananneqq => {0} mip {1} sananne | {0} mip {1} sananne nai value={0} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f20",
+      "question": [
+        "meko",
+        "lok",
+        "moranneqq"
+      ],
+      "expected": [
+        "meko",
+        "tiva",
+        "moranne"
+      ],
+      "answerable": true,
+      "predicted": [
+        "meko",
+        "tiva",
+        "moranne"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} lok moranneqq => {0} {1} moranne | {0} {1} moranne nai value={0} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f21",
+      "question": [
+        "meko",
+        "sola",
+        "nab",
+        "sananneqq"
+      ],
+      "expected": [
+        "meko",
+        "sola",
+        "gol",
+        "sananne"
+      ],
+      "answerable": true,
+      "predicted": [
+        "meko",
+        "sola",
+        "gol",
+        "sananne"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} sola nab sananneqq => {0} sola {1} sananne | {0} sola {1} sananne nai value={0} first",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f22",
+      "question": [
+        "riga",
+        "azba",
+        "moraqq"
+      ],
+      "expected": [
+        "khaza"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "no_supported_relation",
+      "relation": "",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f23",
+      "question": [
+        "riga",
+        "azba",
+        "mora",
+        "khi-qq"
+      ],
+      "expected": [
+        "zha"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "no_supported_relation",
+      "relation": "",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f24",
+      "question": [
+        "riga",
+        "emra",
+        "mora",
+        "khi-qq"
+      ],
+      "expected": [
+        "khaza"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "no_supported_relation",
+      "relation": "",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f25",
+      "question": [
+        "riga",
+        "ol-mip",
+        "sanaqq"
+      ],
+      "expected": [
+        "zha"
+      ],
+      "answerable": true,
+      "predicted": [
+        "zha"
+      ],
+      "status": "correct",
+      "confidence": 0.8333333333333334,
+      "reason": "generated",
+      "relation": "{0} ol-mip sanaqq => {0} | {0} mip iv sana nai value={0} choice",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f26",
+      "question": [
+        "riga",
+        "ol-sola",
+        "sanaqq"
+      ],
+      "expected": [
+        "khaza"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "equal_hypotheses_disagree_or_abstain",
+      "relation": "",
+      "alternatives": [
+        [
+          "khaza"
+        ]
+      ],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f27",
+      "question": [
+        "meko",
+        "ol-sola",
+        "sanaqq"
+      ],
+      "expected": [
+        "zha"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "equal_hypotheses_disagree_or_abstain",
+      "relation": "",
+      "alternatives": [
+        [
+          "khaza"
+        ]
+      ],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f28",
+      "question": [
+        "meko",
+        "ol-terk",
+        "sanaqq"
+      ],
+      "expected": [
+        "khaza"
+      ],
+      "answerable": true,
+      "predicted": [
+        "khaza"
+      ],
+      "status": "correct",
+      "confidence": 0.8333333333333334,
+      "reason": "generated",
+      "relation": "{0} ol-terk sanaqq => {0} | {0} mip har sana nai value={0} choice",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f29",
+      "question": [
+        "efan",
+        "naru",
+        "moraqq"
+      ],
+      "expected": [
+        "zha"
+      ],
+      "answerable": true,
+      "predicted": [
+        "zha"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} naru moraqq => {0} | {0} naru mora nai value={0} choice",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f30",
+      "question": [
+        "efan",
+        "olki",
+        "moraqq"
+      ],
+      "expected": [
+        "khaza"
+      ],
+      "answerable": true,
+      "predicted": [
+        "khaza"
+      ],
+      "status": "correct",
+      "confidence": 0.3333333333333333,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} olki moraqq => {0} | {0} olki mora nai value={0} choice",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f31",
+      "question": [
+        "riga",
+        "lok",
+        "dumoraqq"
+      ],
+      "expected": null,
+      "answerable": false,
+      "predicted": null,
+      "status": "correct_rejection",
+      "confidence": 0.0,
+      "reason": "best_hypotheses_abstain",
+      "relation": "{0} lok dumoraqq => {0} {1} dumora | {0} {1} mora nai value={1} previous",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f32",
+      "question": [
+        "riga",
+        "terk",
+        "nab",
+        "sanaqq"
+      ],
+      "expected": null,
+      "answerable": false,
+      "predicted": null,
+      "status": "correct_rejection",
+      "confidence": 0.0,
+      "reason": "selector_not_identified",
+      "relation": "{0} terk nab sanaqq => {0} terk {1} sana | {0} terk {1} sana nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f33",
+      "question": [
+        "moraqq",
+        "lok",
+        "efan"
+      ],
+      "expected": [
+        "efan",
+        "naru",
+        "mora"
+      ],
+      "answerable": true,
+      "predicted": [
+        "efan",
+        "naru",
+        "mora"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_unordered_fallback",
+      "relation": "{0} lok moraqq => {0} {1} mora | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f34",
+      "question": [
+        "dumoraqq",
+        "lok",
+        "efan"
+      ],
+      "expected": [
+        "efan",
+        "olki",
+        "dumora"
+      ],
+      "answerable": true,
+      "predicted": [
+        "efan",
+        "olki",
+        "dumora"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_unordered_fallback",
+      "relation": "{0} lok dumoraqq => {0} {1} dumora | {0} {1} mora nai value={1} previous",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f35",
+      "question": [
+        "sanaqq",
+        "nab",
+        "jara",
+        "mip"
+      ],
+      "expected": [
+        "jara",
+        "mip",
+        "dra-nul",
+        "sana"
+      ],
+      "answerable": true,
+      "predicted": [
+        "jara",
+        "mip",
+        "dra-nul",
+        "sana"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_unordered_fallback",
+      "relation": "{0} mip nab sanaqq => {0} mip {1} sana | {0} mip {1} sana nai value={1} last",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f36",
+      "question": [
+        "dusanaqq",
+        "nab",
+        "jara",
+        "mip"
+      ],
+      "expected": [
+        "jara",
+        "mip",
+        "fes",
+        "dusana"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "selector_not_identified",
+      "relation": "",
+      "alternatives": [
+        [
+          "jara",
+          "sola",
+          "fes",
+          "dusana"
+        ],
+        [
+          "jara",
+          "sola",
+          "iv",
+          "dusana"
+        ]
+      ],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f37",
+      "question": [
+        "moraqq",
+        "sav",
+        "emra"
+      ],
+      "expected": [
+        "sar",
+        "avo",
+        "ul",
+        "beko",
+        "ul",
+        "cenu",
+        "ul",
+        "riga"
+      ],
+      "answerable": true,
+      "predicted": [
+        "sar",
+        "avo",
+        "ul",
+        "beko",
+        "ul",
+        "cenu",
+        "ul",
+        "riga"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_unordered_fallback",
+      "relation": "{0} sav moraqq => sar {0} | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f38",
+      "question": [
+        "moraqq",
+        "sav",
+        "tiva"
+      ],
+      "expected": [
+        "sar",
+        "nulra"
+      ],
+      "answerable": true,
+      "predicted": [
+        "sar",
+        "nulra"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_unordered_fallback",
+      "relation": "{0} sav moraqq => sar {0} | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f39",
+      "question": [
+        "moranneqq",
+        "lok",
+        "riga"
+      ],
+      "expected": [
+        "riga",
+        "naru",
+        "moranne"
+      ],
+      "answerable": true,
+      "predicted": [
+        "riga",
+        "naru",
+        "moranne"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_unordered_fallback",
+      "relation": "{0} lok moranneqq => {0} {1} moranne | {0} {1} moranne nai value={0} last",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f40",
+      "question": [
+        "sananneqq",
+        "nab",
+        "riga",
+        "mip"
+      ],
+      "expected": [
+        "riga",
+        "mip",
+        "iv",
+        "sananne"
+      ],
+      "answerable": true,
+      "predicted": [
+        "riga",
+        "mip",
+        "iv",
+        "sananne"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_unordered_fallback",
+      "relation": "{0} mip nab sananneqq => {0} mip {1} sananne | {0} mip {1} sananne nai value={0} last",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f41",
+      "question": [
+        "sanaqq",
+        "riga",
+        "ol-mip"
+      ],
+      "expected": [
+        "zha"
+      ],
+      "answerable": true,
+      "predicted": [
+        "zha"
+      ],
+      "status": "correct",
+      "confidence": 0.3333333333333333,
+      "reason": "generated_unordered_fallback",
+      "relation": "{0} ol-mip sanaqq => {0} | {0} mip iv sana nai value={0} choice",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f42",
+      "question": [
+        "moraqq",
+        "efan",
+        "naru"
+      ],
+      "expected": [
+        "zha"
+      ],
+      "answerable": true,
+      "predicted": [
+        "zha"
+      ],
+      "status": "correct",
+      "confidence": 0.5,
+      "reason": "generated_unordered_fallback",
+      "relation": "{0} naru moraqq => {0} | {0} naru mora nai value={0} choice",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f43",
+      "question": [
+        "khi-qq",
+        "mora",
+        "riga",
+        "azba"
+      ],
+      "expected": [
+        "zha"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "no_supported_relation",
+      "relation": "",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f44",
+      "question": [
+        "sanaqq",
+        "ol-sola",
+        "meko"
+      ],
+      "expected": [
+        "zha"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "equal_hypotheses_disagree_or_abstain",
+      "relation": "",
+      "alternatives": [
+        [
+          "khaza"
+        ]
+      ],
+      "strategy": "unordered_fallback"
+    }
+  ],
+  "errors": [
+    {
+      "id": "f04",
+      "question": [
+        "zilo",
+        "sav",
+        "moraqq"
+      ],
+      "expected": [
+        "sar",
+        "kemu",
+        "ul",
+        "gisa"
+      ],
+      "answerable": true,
+      "predicted": [
+        "sar",
+        "gisa",
+        "ul",
+        "kemu"
+      ],
+      "status": "wrong",
+      "confidence": 0.5,
+      "reason": "generated_selector_consensus",
+      "relation": "{0} sav moraqq => sar {0} | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "f15",
+      "question": [
+        "jara",
+        "mip",
+        "nab",
+        "dusanaqq"
+      ],
+      "expected": [
+        "jara",
+        "mip",
+        "fes",
+        "dusana"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "selector_not_identified",
+      "relation": "",
+      "alternatives": [
+        [
+          "jara",
+          "sola",
+          "fes",
+          "dusana"
+        ],
+        [
+          "jara",
+          "sola",
+          "iv",
+          "dusana"
+        ]
+      ],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f22",
+      "question": [
+        "riga",
+        "azba",
+        "moraqq"
+      ],
+      "expected": [
+        "khaza"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "no_supported_relation",
+      "relation": "",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f23",
+      "question": [
+        "riga",
+        "azba",
+        "mora",
+        "khi-qq"
+      ],
+      "expected": [
+        "zha"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "no_supported_relation",
+      "relation": "",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f24",
+      "question": [
+        "riga",
+        "emra",
+        "mora",
+        "khi-qq"
+      ],
+      "expected": [
+        "khaza"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "no_supported_relation",
+      "relation": "",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f26",
+      "question": [
+        "riga",
+        "ol-sola",
+        "sanaqq"
+      ],
+      "expected": [
+        "khaza"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "equal_hypotheses_disagree_or_abstain",
+      "relation": "",
+      "alternatives": [
+        [
+          "khaza"
+        ]
+      ],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f27",
+      "question": [
+        "meko",
+        "ol-sola",
+        "sanaqq"
+      ],
+      "expected": [
+        "zha"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "equal_hypotheses_disagree_or_abstain",
+      "relation": "",
+      "alternatives": [
+        [
+          "khaza"
+        ]
+      ],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f36",
+      "question": [
+        "dusanaqq",
+        "nab",
+        "jara",
+        "mip"
+      ],
+      "expected": [
+        "jara",
+        "mip",
+        "fes",
+        "dusana"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "selector_not_identified",
+      "relation": "",
+      "alternatives": [
+        [
+          "jara",
+          "sola",
+          "fes",
+          "dusana"
+        ],
+        [
+          "jara",
+          "sola",
+          "iv",
+          "dusana"
+        ]
+      ],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f43",
+      "question": [
+        "khi-qq",
+        "mora",
+        "riga",
+        "azba"
+      ],
+      "expected": [
+        "zha"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "no_supported_relation",
+      "relation": "",
+      "alternatives": [],
+      "strategy": "unordered_fallback"
+    },
+    {
+      "id": "f44",
+      "question": [
+        "sanaqq",
+        "ol-sola",
+        "meko"
+      ],
+      "expected": [
+        "zha"
+      ],
+      "answerable": true,
+      "predicted": null,
+      "status": "unknown",
+      "confidence": 0.0,
+      "reason": "equal_hypotheses_disagree_or_abstain",
+      "relation": "",
+      "alternatives": [
+        [
+          "khaza"
+        ]
+      ],
+      "strategy": "unordered_fallback"
+    }
+  ],
+  "rejections": [
+    {
+      "id": "f07",
+      "question": [
+        "lexo",
+        "sav",
+        "moraqq"
+      ],
+      "expected": null,
+      "answerable": false,
+      "predicted": null,
+      "status": "correct_rejection",
+      "confidence": 0.0,
+      "reason": "selector_not_identified",
+      "relation": "{0} sav moraqq => sar {0} | {0} {1} mora nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f31",
+      "question": [
+        "riga",
+        "lok",
+        "dumoraqq"
+      ],
+      "expected": null,
+      "answerable": false,
+      "predicted": null,
+      "status": "correct_rejection",
+      "confidence": 0.0,
+      "reason": "best_hypotheses_abstain",
+      "relation": "{0} lok dumoraqq => {0} {1} dumora | {0} {1} mora nai value={1} previous",
+      "alternatives": [],
+      "strategy": "ordered"
+    },
+    {
+      "id": "f32",
+      "question": [
+        "riga",
+        "terk",
+        "nab",
+        "sanaqq"
+      ],
+      "expected": null,
+      "answerable": false,
+      "predicted": null,
+      "status": "correct_rejection",
+      "confidence": 0.0,
+      "reason": "selector_not_identified",
+      "relation": "{0} terk nab sanaqq => {0} terk {1} sana | {0} terk {1} sana nai value={1} last",
+      "alternatives": [],
+      "strategy": "ordered"
+    }
+  ],
+  "calibration_samples": 32,
+  "fallback": {
+    "total": 15,
+    "correct": 9,
+    "wrong": 0,
+    "unknown": 6,
+    "correct_rejection": 0
+  },
+  "calibration": [
+    {
+      "confidence": 0.3333333333333333,
+      "count": 2.0,
+      "observed_accuracy": 1.0,
+      "monotone_accuracy": 0.9615384615384616,
+      "raw_monotonic": false
+    },
+    {
+      "confidence": 0.5,
+      "count": 24.0,
+      "observed_accuracy": 0.9583333333333334,
+      "monotone_accuracy": 0.9615384615384616,
+      "raw_monotonic": false
+    },
+    {
+      "confidence": 0.8333333333333334,
+      "count": 2.0,
+      "observed_accuracy": 1.0,
+      "monotone_accuracy": 1.0,
+      "raw_monotonic": false
+    },
+    {
+      "confidence": 1.0,
+      "count": 4.0,
+      "observed_accuracy": 1.0,
+      "monotone_accuracy": 1.0,
+      "raw_monotonic": false
+    }
+  ],
+  "evaluation_set": "kelvani2/fresh3_test.jsonl"
+}

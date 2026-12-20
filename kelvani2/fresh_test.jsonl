@@ -1,0 +1,28 @@
+{"type":"fact","id":"zf00","section":"ark fresh","text":["sano","vesu","mora","nai"]}
+{"type":"qa","id":"f01","question":["vesu","sav","moraqq"],"answer":["sar","falo","ul","henu","ul","ilvo","ul","sano"]}
+{"type":"qa","id":"f02","question":["emra","sav","moraqq"],"answer":["sar","avo","ul","beko","ul","cenu"]}
+{"type":"qa","id":"f03","question":["kera","sav","moraqq"],"answer":["sar","jara","ul","liso"]}
+{"type":"fact","id":"zf01","section":"ark fresh","text":["pira","emra","mora","nai"]}
+{"type":"qa","id":"f04","question":["tiva","sav","moraqq"],"answer":["sar","nulra"]}
+{"type":"qa","id":"f05","question":["emra","sav","moraqq"],"answer":["sar","avo","ul","beko","ul","cenu","ul","pira"]}
+{"type":"fact","id":"zf02","section":"ark fresh","text":["dori","kera","mora","nai"]}
+{"type":"qa","id":"f06","question":["dori","lok","moraqq"],"answer":["dori","kera","mora"]}
+{"type":"qa","id":"f07","question":["dori","lok","dumoraqq"],"answer":["dori","urta","dumora"]}
+{"type":"fact","id":"zf03","section":"ark fresh","text":["falo","olki","mora","nai"]}
+{"type":"fact","id":"zf04","section":"ark tuzatish","text":["falo","vesu","mora","nai"]}
+{"type":"qa","id":"f08","question":["falo","lok","moraqq"],"answer":["falo","vesu","mora"]}
+{"type":"qa","id":"f09","question":["falo","lok","dumoraqq"],"answer":["falo","olki","dumora"]}
+{"type":"fact","id":"zf05","section":"ark fresh","text":["cenu","mip","iv","sana","nai"]}
+{"type":"qa","id":"f10","question":["cenu","mip","nab","sanaqq"],"answer":["cenu","mip","iv","sana"]}
+{"type":"qa","id":"f11","question":["cenu","mip","nab","dusanaqq"],"answer":["cenu","mip","har","dusana"]}
+{"type":"fact","id":"zf06","section":"ark fresh","text":["dori","sola","gol","sana","nai"]}
+{"type":"fact","id":"zf07","section":"ark tuzatish","text":["dori","sola","dra","sana","nai"]}
+{"type":"qa","id":"f12","question":["dori","sola","nab","sanaqq"],"answer":["dori","sola","dra","sana"]}
+{"type":"qa","id":"f13","question":["dori","sola","nab","dusanaqq"],"answer":["dori","sola","gol","dusana"]}
+{"type":"qa","id":"f14","question":["dori","kera","moraqq"],"answer":["zha"]}
+{"type":"qa","id":"f15","question":["dori","urta","moraqq"],"answer":["khaza"]}
+{"type":"qa","id":"f16","question":["mezo","sav","moraqq"],"answer":null}
+{"type":"qa","id":"f17","question":["vun","lok","moraqq"],"answer":null}
+{"type":"qa","id":"f18","question":["sano","lok","dumoraqq"],"answer":null}
+{"type":"qa","id":"f19","question":["moraqq","lok","sano"],"answer":["sano","vesu","mora"]}
+{"type":"qa","id":"f20","question":["sanaqq","nab","cenu","mip"],"answer":["cenu","mip","iv","sana"]}

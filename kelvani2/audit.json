@@ -1,0 +1,294 @@
+{
+  "grep_command": "grep -R -n -F -w -f <data-vocabulary> --include=*.py <source-root>",
+  "language_token_hits": [],
+  "structural_findings": [
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/calibration.py",
+      "line": 94,
+      "source": "group[0] += 1.0"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/calibration.py",
+      "line": 95,
+      "source": "group[1] += float(correct)"
+    },
+    {
+      "kind": "numeric_length_comparison",
+      "file": "kristal/calibration.py",
+      "line": 70,
+      "source": "while len(blocks) > 1 and blocks[-2].mean > blocks[-1].mean:"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/calibration.py",
+      "line": 97,
+      "source": "{\"confidence\": score, \"count\": values[0], \"correct\": values[1]}"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/calibration.py",
+      "line": 97,
+      "source": "{\"confidence\": score, \"count\": values[0], \"correct\": values[1]}"
+    },
+    {
+      "kind": "numeric_length_comparison",
+      "file": "kristal/calibration.py",
+      "line": 37,
+      "source": "while len(blocks) > 1 and blocks[-2].mean > blocks[-1].mean:"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/dialogue.py",
+      "line": 56,
+      "source": "order: str = ORDERS[0]"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/dialogue.py",
+      "line": 181,
+      "source": "best = predictions[0][0]"
+    },
+    {
+      "kind": "numeric_length_comparison",
+      "file": "kristal/dialogue.py",
+      "line": 188,
+      "source": "if len(distinct) > 1:"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/dialogue.py",
+      "line": 528,
+      "source": "base.order = ORDERS[0]"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/dialogue.py",
+      "line": 181,
+      "source": "best = predictions[0][0]"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/dialogue.py",
+      "line": 403,
+      "source": "question_slots = group[0].question"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/dialogue.py",
+      "line": 404,
+      "source": "answer_slots = group[0].answer"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/dialogue.py",
+      "line": 524,
+      "source": "value = item.answer[0]"
+    },
+    {
+      "kind": "numeric_length_comparison",
+      "file": "kristal/dialogue.py",
+      "line": 275,
+      "source": "if len(bound) < 2:"
+    },
+    {
+      "kind": "numeric_length_comparison",
+      "file": "kristal/dialogue.py",
+      "line": 560,
+      "source": "if len(values) > 1:"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/dialogue.py",
+      "line": 283,
+      "source": "best_quality = candidates[0].quality()"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/dialogue.py",
+      "line": 178,
+      "source": "item[0].signature(),"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/dialogue.py",
+      "line": 177,
+      "source": "tuple(-value for value in item[0].quality()),"
+    },
+    {
+      "kind": "numeric_length_comparison",
+      "file": "kristal/history.py",
+      "line": 239,
+      "source": "if len(values) == 1:"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/history.py",
+      "line": 241,
+      "source": "first, second = values[0], values[1]"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/history.py",
+      "line": 241,
+      "source": "first, second = values[0], values[1]"
+    },
+    {
+      "kind": "numeric_length_comparison",
+      "file": "kristal/history.py",
+      "line": 42,
+      "source": "if len(visible) < 2:"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/history.py",
+      "line": 46,
+      "source": "return visible[0].value"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/history.py",
+      "line": 240,
+      "source": "return {()} if expected == values[0] else set()"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/model.py",
+      "line": 71,
+      "source": "events.sort(key=lambda item: (item[0], item[1]))"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/model.py",
+      "line": 71,
+      "source": "events.sort(key=lambda item: (item[0], item[1]))"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/patterns.py",
+      "line": 123,
+      "source": "costs[row][0] = row"
+    },
+    {
+      "kind": "numeric_length_comparison",
+      "file": "kristal/patterns.py",
+      "line": 222,
+      "source": "if len(members) >= 2:"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/patterns.py",
+      "line": 125,
+      "source": "costs[0][column] = column"
+    },
+    {
+      "kind": "numeric_length_comparison",
+      "file": "kristal/patterns.py",
+      "line": 177,
+      "source": "if len(region) < 2 or not any(isinstance(part, Slot) for part in region):"
+    },
+    {
+      "kind": "numeric_length_comparison",
+      "file": "kristal/stream.py",
+      "line": 134,
+      "source": "while len(clusters) > 1:"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 191,
+      "source": "return max(counts.items(), key=lambda item: (item[1], -item[0]))[0]"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 65,
+      "source": "model.rules.append((pair[0], pair[1], replacement))"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 65,
+      "source": "model.rules.append((pair[0], pair[1], replacement))"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 67,
+      "source": "_replace_pair(sequence, pair[0], pair[1], replacement)"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 67,
+      "source": "_replace_pair(sequence, pair[0], pair[1], replacement)"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 263,
+      "source": "totals[mode][1] += 1"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 92,
+      "source": "and encoded[index][0] == left"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 93,
+      "source": "and encoded[index + 1][0] == right"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 265,
+      "source": "totals[mode][2] += 1"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 267,
+      "source": "totals[mode][0] += 1"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 58,
+      "source": "pair, count = max(pairs.items(), key=lambda item: (item[1], item[0]))"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 58,
+      "source": "pair, count = max(pairs.items(), key=lambda item: (item[1], item[0]))"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 95,
+      "source": "output.append((replacement, encoded[index][1], encoded[index + 1][2]))"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 95,
+      "source": "output.append((replacement, encoded[index][1], encoded[index + 1][2]))"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 191,
+      "source": "return max(counts.items(), key=lambda item: (item[1], -item[0]))[0]"
+    },
+    {
+      "kind": "constant_subscript",
+      "file": "kristal/stream.py",
+      "line": 191,
+      "source": "return max(counts.items(), key=lambda item: (item[1], -item[0]))[0]"
+    }
+  ]
+}

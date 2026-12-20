@@ -1,0 +1,64 @@
+{"type": "fact", "id": "zf3001", "section": "ark fresh3", "text": ["riga", "emra", "mora", "nai"]}
+{"type": "fact", "id": "zf3002", "section": "ark fresh3", "text": ["riga", "mip", "gol", "sana", "nai"]}
+{"type": "fact", "id": "zf3003", "section": "ark fresh3", "text": ["riga", "ol-mip", "sana", "nai"]}
+{"type": "fact", "id": "zf3004", "section": "ark fresh3", "text": ["riga", "naru", "moranne", "nai"]}
+{"type": "fact", "id": "zf3005", "section": "ark fresh3", "text": ["riga", "mip", "iv", "sananne", "nai"]}
+{"type": "fact", "id": "zf3006", "section": "ark fresh3", "text": ["riga", "azba", "mora", "khi", "nai"]}
+{"type": "fact", "id": "zf3007", "section": "ark fresh3", "text": ["meko", "olki", "mora", "nai"]}
+{"type": "fact", "id": "zf3008", "section": "ark fresh3", "text": ["meko", "sola", "fes", "sana", "nai"]}
+{"type": "fact", "id": "zf3009", "section": "ark fresh3", "text": ["meko", "ol-sola", "sana", "nai"]}
+{"type": "fact", "id": "zf3010", "section": "ark fresh3", "text": ["meko", "tiva", "moranne", "nai"]}
+{"type": "fact", "id": "zf3011", "section": "ark fresh3", "text": ["meko", "sola", "gol", "sananne", "nai"]}
+{"type": "fact", "id": "zf3012", "section": "ark fresh3", "text": ["pira", "kera", "mora", "nai"]}
+{"type": "fact", "id": "zf3013", "section": "ark fresh3", "text": ["osel", "vesu", "mora", "nai"]}
+{"type": "fact", "id": "zf3014", "section": "ark fresh3", "text": ["efan", "naru", "mora", "nai"]}
+{"type": "fact", "id": "zf3015", "section": "ark fresh3", "text": ["gisa", "zilo", "mora", "nai"]}
+{"type": "fact", "id": "zf3016", "section": "ark fresh3", "text": ["henu", "olki", "mora", "nai"]}
+{"type": "fact", "id": "zf3017", "section": "ark tuzatish", "text": ["henu", "vesu", "mora", "nai"]}
+{"type": "fact", "id": "zf3018", "section": "ark fresh3", "text": ["jara", "mip", "fes", "sana", "nai"]}
+{"type": "fact", "id": "zf3019", "section": "ark tuzatish", "text": ["jara", "mip", "dra-nul", "sana", "nai"]}
+{"type": "fact", "id": "zf3020", "section": "ark fresh3", "text": ["kemu", "sola", "dra", "sana", "nai"]}
+{"type": "qa", "id": "f01", "question": ["emra", "sav", "moraqq"], "answer": ["sar", "avo", "ul", "beko", "ul", "cenu", "ul", "riga"], "new_form": false}
+{"type": "qa", "id": "f02", "question": ["vesu", "sav", "moraqq"], "answer": ["sar", "falo", "ul", "henu", "ul", "ilvo", "ul", "osel"], "new_form": false}
+{"type": "qa", "id": "f03", "question": ["kera", "sav", "moraqq"], "answer": ["sar", "jara", "ul", "liso", "ul", "pira"], "new_form": false}
+{"type": "qa", "id": "f04", "question": ["zilo", "sav", "moraqq"], "answer": ["sar", "kemu", "ul", "gisa"], "new_form": false}
+{"type": "qa", "id": "f05", "question": ["tiva", "sav", "moraqq"], "answer": ["sar", "nulra"], "new_form": false}
+{"type": "qa", "id": "f06", "question": ["naru", "sav", "moraqq"], "answer": ["sar", "efan"], "new_form": false}
+{"type": "qa", "id": "f07", "question": ["lexo", "sav", "moraqq"], "answer": null, "new_form": false}
+{"type": "qa", "id": "f08", "question": ["efan", "lok", "moraqq"], "answer": ["efan", "naru", "mora"], "new_form": false}
+{"type": "qa", "id": "f09", "question": ["efan", "lok", "dumoraqq"], "answer": ["efan", "olki", "dumora"], "new_form": false}
+{"type": "qa", "id": "f10", "question": ["gisa", "lok", "moraqq"], "answer": ["gisa", "zilo", "mora"], "new_form": false}
+{"type": "qa", "id": "f11", "question": ["gisa", "lok", "dumoraqq"], "answer": ["gisa", "urta", "dumora"], "new_form": false}
+{"type": "qa", "id": "f12", "question": ["henu", "lok", "moraqq"], "answer": ["henu", "vesu", "mora"], "new_form": false}
+{"type": "qa", "id": "f13", "question": ["henu", "lok", "dumoraqq"], "answer": ["henu", "olki", "dumora"], "new_form": false}
+{"type": "qa", "id": "f14", "question": ["jara", "mip", "nab", "sanaqq"], "answer": ["jara", "mip", "dra-nul", "sana"], "new_form": false}
+{"type": "qa", "id": "f15", "question": ["jara", "mip", "nab", "dusanaqq"], "answer": ["jara", "mip", "fes", "dusana"], "new_form": false}
+{"type": "qa", "id": "f16", "question": ["kemu", "sola", "nab", "sanaqq"], "answer": ["kemu", "sola", "dra", "sana"], "new_form": false}
+{"type": "qa", "id": "f17", "question": ["kemu", "sola", "nab", "dusanaqq"], "answer": ["kemu", "sola", "har", "dusana"], "new_form": false}
+{"type": "qa", "id": "f18", "question": ["riga", "lok", "moranneqq"], "answer": ["riga", "naru", "moranne"], "new_form": false}
+{"type": "qa", "id": "f19", "question": ["riga", "mip", "nab", "sananneqq"], "answer": ["riga", "mip", "iv", "sananne"], "new_form": false}
+{"type": "qa", "id": "f20", "question": ["meko", "lok", "moranneqq"], "answer": ["meko", "tiva", "moranne"], "new_form": false}
+{"type": "qa", "id": "f21", "question": ["meko", "sola", "nab", "sananneqq"], "answer": ["meko", "sola", "gol", "sananne"], "new_form": false}
+{"type": "qa", "id": "f22", "question": ["riga", "azba", "moraqq"], "answer": ["khaza"], "new_form": false}
+{"type": "qa", "id": "f23", "question": ["riga", "azba", "mora", "khi-qq"], "answer": ["zha"], "new_form": false}
+{"type": "qa", "id": "f24", "question": ["riga", "emra", "mora", "khi-qq"], "answer": ["khaza"], "new_form": false}
+{"type": "qa", "id": "f25", "question": ["riga", "ol-mip", "sanaqq"], "answer": ["zha"], "new_form": false}
+{"type": "qa", "id": "f26", "question": ["riga", "ol-sola", "sanaqq"], "answer": ["khaza"], "new_form": false}
+{"type": "qa", "id": "f27", "question": ["meko", "ol-sola", "sanaqq"], "answer": ["zha"], "new_form": false}
+{"type": "qa", "id": "f28", "question": ["meko", "ol-terk", "sanaqq"], "answer": ["khaza"], "new_form": false}
+{"type": "qa", "id": "f29", "question": ["efan", "naru", "moraqq"], "answer": ["zha"], "new_form": false}
+{"type": "qa", "id": "f30", "question": ["efan", "olki", "moraqq"], "answer": ["khaza"], "new_form": false}
+{"type": "qa", "id": "f31", "question": ["riga", "lok", "dumoraqq"], "answer": null, "new_form": false}
+{"type": "qa", "id": "f32", "question": ["riga", "terk", "nab", "sanaqq"], "answer": null, "new_form": false}
+{"type": "qa", "id": "f33", "question": ["moraqq", "lok", "efan"], "answer": ["efan", "naru", "mora"], "new_form": true}
+{"type": "qa", "id": "f34", "question": ["dumoraqq", "lok", "efan"], "answer": ["efan", "olki", "dumora"], "new_form": true}
+{"type": "qa", "id": "f35", "question": ["sanaqq", "nab", "jara", "mip"], "answer": ["jara", "mip", "dra-nul", "sana"], "new_form": true}
+{"type": "qa", "id": "f36", "question": ["dusanaqq", "nab", "jara", "mip"], "answer": ["jara", "mip", "fes", "dusana"], "new_form": true}
+{"type": "qa", "id": "f37", "question": ["moraqq", "sav", "emra"], "answer": ["sar", "avo", "ul", "beko", "ul", "cenu", "ul", "riga"], "new_form": true}
+{"type": "qa", "id": "f38", "question": ["moraqq", "sav", "tiva"], "answer": ["sar", "nulra"], "new_form": true}
+{"type": "qa", "id": "f39", "question": ["moranneqq", "lok", "riga"], "answer": ["riga", "naru", "moranne"], "new_form": true}
+{"type": "qa", "id": "f40", "question": ["sananneqq", "nab", "riga", "mip"], "answer": ["riga", "mip", "iv", "sananne"], "new_form": true}
+{"type": "qa", "id": "f41", "question": ["sanaqq", "riga", "ol-mip"], "answer": ["zha"], "new_form": true}
+{"type": "qa", "id": "f42", "question": ["moraqq", "efan", "naru"], "answer": ["zha"], "new_form": true}
+{"type": "qa", "id": "f43", "question": ["khi-qq", "mora", "riga", "azba"], "answer": ["zha"], "new_form": true}
+{"type": "qa", "id": "f44", "question": ["sanaqq", "ol-sola", "meko"], "answer": ["zha"], "new_form": true}

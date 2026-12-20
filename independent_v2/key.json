@@ -1,0 +1,24 @@
+{
+  "created_before_execution": true,
+  "dataset": "fresh post-fix independent test; training file is independent/train.jsonl",
+  "answers": [
+    {"id":"m01","expected":["L","q4"]},
+    {"id":"m02","expected":["P","q7"]},
+    {"id":"m03","expected":["L","q4"]},
+    {"id":"m04","expected":["P","q0"]},
+    {"id":"m05","expected":["R","b0","++","b4","++","b8"]},
+    {"id":"m06","expected":null},
+    {"id":"m07","expected":null},
+    {"id":"m08","expected":["1"]},
+    {"id":"m09","expected":["0"]},
+    {"id":"m10","expected":["1"]},
+    {"id":"m11","expected":["0"]},
+    {"id":"m12","expected":["0"]},
+    {"id":"m13","expected":["1"]},
+    {"id":"m14","expected":["O","v6"]},
+    {"id":"m15","expected":["L","q","nine","south"]},
+    {"id":"m16","expected":["O","v","nine"]},
+    {"id":"m17","expected":null},
+    {"id":"m18","expected":null}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status_counts": {
+    "correct": 31,
+    "wrong": 1,
+    "correct_rejection": 3,
+    "unknown": 9
+  },
+  "total": 44,
+  "answerable": 41,
+  "fallback_all": {
+    "unknown": 6,
+    "correct": 9
+  },
+  "fallback_total": 15,
+  "intended_new_forms": 12,
+  "intended_new_form_results": {
+    "correct": 9,
+    "unknown": 3
+  },
+  "selector_consensus": {
+    "correct": 16,
+    "wrong": 1
+  },
+  "selector_rejections": 4,
+  "key_errors": [
+    "f04"
+  ]
+}

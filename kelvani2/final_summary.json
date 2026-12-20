@@ -1,0 +1,10 @@
+{
+  "correct": 13,
+  "unknown": 3,
+  "wrong": 1,
+  "correct_rejection": 3,
+  "total": 20,
+  "answerable": 17,
+  "new_sentence_total": 14,
+  "new_sentence_correct": 12
+}
